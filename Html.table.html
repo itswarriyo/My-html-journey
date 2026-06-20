@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        tr:nth-child(even) {
+            background-color: rgb(65, 225, 225);
+        }
+
+        td {
+            /* display: block; */
+            width: 10px;
+            height: 29px;
+        }
+
+        th {
+            font-weight: 999;
+            font-size: xx-large;
+        }
+
+        tbody {
+            background-color: rgb(124, 45, 214);
+            transition: all ease 3s;
+        }
+
+        tbody:hover {
+            background-color: rgb(69, 197, 30);
+            font-size: xx-large;
+        }
+
+        thead {
+            background-color: rgb(223, 220, 48);
+            transition: all ease 3s;
+
+        }
+
+        thead:hover {
+            background-color: rgb(223, 48, 185);
+
+        }
+    </style>
+
+</head>
+
+<body>
+    <h1>HTML Table </h1>
+    <table border="19px">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Country </th>
+                <th>Age</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Abdullah</td>
+                <td>Pakistan</td>
+                <td>12</td>
+
+            </tr>
+            <tr>
+                <td style="background-color: rgb(211, 32, 32);">Ali</td>
+                <td>India</td>
+                <td>32</td>
+
+            </tr>
+            <tr>
+                <td>Mazz</td>
+                <td>Dubia</td>
+                <td>14</td>
+
+            </tr>
+        </tbody>
+    </table>
+</body>

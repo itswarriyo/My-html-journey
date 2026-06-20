@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Target, Self, Parent Example</title>
+<style>
+    /* TOP – poore page ka background */
+    body {
+        background-color: #f0f0f0;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        padding: 20px;
+    }
+
+    /* PARENT – box ka container */
+    .parent {
+        border: 2px solid black;
+        padding: 20px;
+        margin: 20px auto;
+        width: 300px;
+        background-color: lightyellow;
+        transition: all 0.3s ease;
+    }
+
+    /* SELF – khud element */
+    .black {
+        color: white;
+        background-color: black;
+        padding: 10px;
+        font-weight: bold;
+    }
+
+    /* TARGET – jab link click ho */
+    :target {
+        border: 3px solid red;
+        background-color: orange;
+        color: white;
+    }
+</style>
+</head>
+<body>
+
+<h1>CSS Target, Parent & Self Example</h1>
+
+<a href="#box1">Go to Box 1</a>
+
+<div class="parent">
+    <p id="box1" class="black">I am the black box (self)</p>
+</div>
+
+</body>
+</html>

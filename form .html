@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #a19a9a;
+        }
+
+        form {
+            width: 300px;
+            background: white;
+            padding: 25px;
+            margin: 40px auto;
+            border-radius: 8px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input, textarea, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 12px;
+            margin-bottom: 12px;
+        }
+
+        button {
+            background-color: black;
+            color: white;
+            padding: 10px;
+            border: none;
+            width: 100%;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #444;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+<form action="#" method="get">
+
+    <label for="name">Full Name</label>
+    <input type="text" id="name" placeholder="Enter your name" required>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" placeholder="Enter your email" required>
+
+    <label for="password">Password</label>
+    <input type="password" id="password" placeholder="Enter password" required>
+
+    <label>Gender</label>
+    <input type="radio" name="gender"> Male
+    <input type="radio" name="gender"> Female
+
+    <br><br>
+
+    <label>Skills</label>
+    <input type="checkbox"> HTML
+    <input type="checkbox"> CSS
+    <input type="checkbox"> JavaScript
+
+    <br><br>
+
+    <label for="country">Country</label>
+    <select id="country">
+        <optgroup label="Country"></optgroup>
+        <option>Select country</option>
+        <option>Pakistan</option> 
+        <option>India</option>
+        <option>Other</option>
+    </select>
+
+    <label for="message">Message</label>
+    <textarea id="message" rows="3" placeholder="Write something..."></textarea>
+
+    <button type="submit">Submit</button>
+
+</form>
+
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Overflow Example</title>
+    <style>
+        .box {
+            width: 250px;
+            height: 150px;
+            border: 2px solid black;
+            padding: 10px;
+            margin: 20px;
+            float: left;
+        }
+
+        .scroll {
+            overflow: scroll;
+            /* scroll bar show */
+        }
+
+        .hidden {
+
+            overflow: hidden;
+            /* extra content hide */
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box scroll">
+        <b>Overflow: Scroll</b><br>
+        Ye bohot zyada text hai jo box ke andar fit nahi ho raha.
+        Is liye scroll bar aa rahi hai.
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit nulla tenetur assumenda cumque aliquid
+        explicabo quidem iste qui quae ab possimus eum unde fugiat doloribus quod laboriosam, alias adipisci architecto
+        sequi non doloremque? Veniam provident cumque aperiam recusandae, ex repudiandae error eum modi rerum non
+        laboriosam reprehenderit numquam consequatur ratione nam atque? Asperiores rerum molestiae excepturi officia
+        enim reiciendis in esse labore optio ut obcaecati, alias corporis ratione impedit cumque deleniti iste fugit
+        neque totam iusto laudantium amet voluptates! Ducimus nostrum natus harum iste accusamus excepturi. Labore
+        tempora magni inventore dolorem deserunt corrupti qui saepe facilis! Iure dolorum dolore veniam.
+    </div>
+
+    <div class="box hidden">
+        <b>Overflow: Hidden</b><br>
+        Ye bohot zyada text hai jo box se bahar nikal raha hai
+        lekin overflow hidden ki wajah se dikhai nahi dega.
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit facere dolorem dolore, aliquid optio
+        architecto cum vel? Eaque nisi consequuntur fuga quod. Commodi impedit, corporis voluptate ab iusto dolores
+        natus, tempore voluptatibus expedita magni veritatis adipisci fuga nam aut soluta odit dicta, dolorem velit.
+        Soluta nesciunt quos ipsa perspiciatis error, reprehenderit ratione sint atque, tempore voluptatem numquam harum
+        aliquid nam facilis voluptates ipsam repellendus corrupti ab, nemo quas sit illum blanditiis. Sunt unde
+        perspiciatis labore? Assumenda libero excepturi veniam dolores ex fuga commodi, a facere molestias repellendus
+        architecto esse ut incidunt nesciunt sed, possimus odio exercitationem culpa suscipit! Adipisci, corporis.
+    </div>
+
+</body>
+
+</html>

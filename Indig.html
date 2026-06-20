@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Dev</title>
+    <style>
+        h1,
+        h2,
+        h5 {
+
+            background-color: violet;
+
+            color: rgba(6, 6, 6, 0.9);
+
+            width: 190px;
+
+            height: 40px;
+        }
+
+        #ancar {
+
+            display: inline-block;
+            /* 👈 yahi main fix hai */
+
+            color: black;
+
+            background-color: yellow;
+
+            padding: 10px;
+
+            border-radius: 100px;
+
+            text-decoration: none;
+
+            margin-top: 10px;
+
+            transition: all ease 3s;
+
+        }
+
+        #ancar:hover {
+
+            color: rgb(192, 226, 1);
+
+            background-color: rgb(14, 14, 12);
+
+            padding: 10px;
+
+            border-radius: 100px;
+
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h3> &nbsp; &gt; &lt; &amp; &cent; &pound; &euro; &dollar; &yen; &quot; &apos; &copy; &reg; &trade; &emsp; &ensp;
+        a&#768; a&#769; a&#770; a&#771; </h3>
+
+    <h1>Headin &nbsp; &lt;1 &gt;</h1>
+
+    <h1 hidden>Heading 1</h1>
+
+    <h2>Heading 2</h2>
+
+    <h3>Heading 3</h3>
+
+    <h4>Heading 4</h4>
+
+    <center>
+        <h5>Heading 5</h5>
+    </center>
+
+    <h6>Heading 6</h6>
+
+    <a href="https://www.youtube.com/"><button>Youtube</button>
+
+    </a>
+
+    <br><br>
+
+    <div>
+
+        <a href="https://www.youtube.com/">Youtube</a>
+
+    </div>
+
+
+    <br><br>
+
+    <img width="99" height="80" src="https://www.k12digest.com/wp-content/uploads/2024/03/1-3-550x330.jpg" alt="image">
+
+    <!-- agar hum without style height or widht dey to without px bi chaley gha or px like 33 , 33px or style mey px zarori -->
+
+    <img width="99px" height="80px" src="Desktop-Wallpaper-islamic.jpg" alt="image">
+
+    <a href="https://www.youtube.com/" title="youtube">
+
+        <img width="99px" height="80px" src="Desktop-Wallpaper-islamic.jpg" alt="image">
+
+    </a>
+
+    <p align="right">
+
+        Lorem
+
+        ipsum
+
+
+        dolor sit amet consectetur adipisi cing elit. Modi,
+        asperiores fugit. Minus perspiciatis eaque temporibus soluta nesciunt voluptatum dolorum molestias!</p>
+
+    <p align="left" style="color: rgb(6, 6, 6); background-color: yellow;">Lorem ipsum dolor sit amet consectetur
+        adipisicing elit. Modi, asperiores fugit. Minus perspiciatis eaque temporibus soluta nesciunt voluptatum dolorum
+        molestias!</p>
+
+    <p align="center" style="font-weight: 800;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi,
+        asperiores fugit. Minus perspiciatis eaque temporibus soluta nesciunt voluptatum dolorum molestias!</p>
+
+    <pre>
+
+    <b>Bold     text</b> <strong>strong</strong> <i>italic</i> <em>Zor wala italic </em>
+
+    <mark>Mark</mark> <small>Small</small> <del>Delete</del> <ins>ins</ins> <sub>Sub</sub>
+
+    <sup>sup</sup>
+
+</pre>
+
+    <!-- p hum hum jo marzi karey like spaca jitni marzi  browser os ko sai wla hi dhikhata ha
+
+but pre mey jaisey likho waisey hi show hota ha   -->
+
+    <hr>
+
+    <ul style="list-style-type: circle;">
+
+        <li>html</li>
+
+        <ul>
+
+            <li>html</li>
+
+            <li>css</li>
+
+            <ul>
+
+                <li>html</li>
+
+                <li>css</li>
+
+            </ul>
+        </ul>
+
+        <li>css</li>
+
+        <li>java</li>
+
+        <ul>
+
+            <li>html</li>
+
+            <li>css</li>
+
+        </ul>
+
+        <li>script</li>
+
+    </ul>
+
+    <hr>
+
+    <ol type="1" start="4" reversed>
+
+        <li>html</li>
+
+        <li>css</li>
+
+        <li>java</li>
+
+    </ol>
+
+    <form method="get" target="_blank" action="https://w3schools.com/action_page.php">
+
+        <label for="firstName"> Enter your name;</label>
+
+        <br><br>
+
+        <input type="text" id="firstName" value="First name" placeholder="Enter your first name" name="First name">
+
+        <br><br>
+
+        <label for="lastName"> Enter your name;</label>
+
+        <br><br>
+        <input type="text" id="lastName" value="Last name" placeholder="Enter your last name" name="Last name">
+
+        <br><br>
+
+        <label for="queastionBox"> Enter your question</label>
+
+        <br><br>
+
+        <textarea required name="Question" id="queastionBox"></textarea>
+
+        <br><br>
+
+        <input type="submit" value="submit">
+
+    </form>
+
+    <!--  without validaton -->
+    <br><br>
+
+    <form novalidate target="_blank" action="https://w3schools.com/action_page.php">
+
+        <fieldset>
+
+            <legend> Form </legend>
+
+            <label for="firstName"> Enter your name;</label>
+
+            <br><br>
+
+            <input type="text" id="firstName" maxlength="20" value="First name" placeholder="Enter your first name"
+                name="First name">
+
+            <br><br>
+
+
+            <label for="lastName"> Enter your name;</label>
+
+            <br><br>
+
+            <input required type="text" id="lastName" value="Last name" placeholder="Enter your last name"
+                name="Last name">
+
+            <br><br>
+
+            <label for="password">Enter wify password</label>
+
+            <br><br>
+
+            <input type="password" name="password" id="password">
+
+            <br><br>
+
+            <label for="queastionBox"> Enter your question</label>
+
+            <br><br>
+
+            <textarea rows="3" cols="15" required name="Question" id="queastionBox"></textarea>
+
+            <br><br>
+
+            <label for="technology">Select your skill:</label>
+
+            <select name="skill" id="technology" size="" multiple>
+
+                <option value="">Select Your skill</option>
+
+                <optgroup label="Group Name">
+
+                    <option value="value1">Option 1</option>
+
+                    <option value="value2">Option 2</option>
+
+                </optgroup>
+
+                <option value="JS">Javascript</option>
+
+                <option selected value="html">html</option>
+
+                <option value="css">css</option>
+
+            </select>
+
+            <br><br>
+
+
+            <label for="location">Country</label>
+
+            <br><br>
+
+
+            <input type="text" name="Country" id="location" list="possible">
+
+            <datalist id="possible">
+
+                <option value="pak">pakistan</option>
+
+                <option value="inf">india</option>
+
+                <option value="af">afgnaistan</option>
+
+            </datalist>
+
+            <hr>
+
+            <hr>
+            <hr>
+
+            <select>
+
+                <optgroup label="Asia"></optgroup>
+
+                <option value="slect"> Plz slect a country</option>
+
+                <option value="pak">pakistan</option>
+
+                <option value="inf">india</option>
+
+                <option value="af">afgnaistan</option>
+
+            </select>
+
+            <hr>
+            <hr>
+
+            <input type="submit" value="submit">
+
+            <br><br>
+
+            <input type="button" value="Button">
+
+            <label for="checkbox">
+
+                Hobbies :
+
+                <input type="checkbox" name="agree[]" id="checkbox">
+
+                Dancing
+
+                <input checked type="checkbox" name="agree[]">
+
+                Singing
+
+            </label>
+            <!-- Difference between radio or check hum checkbox mey 
+ multiple value select kar saktey ha or 
+radio mey only one or hum  checkbox mey [] ye is liyea detey ha key 
+ye mulyiple value store kar sakta ha  
+-->
+            <br>
+
+            <br> Radio :
+
+            <label for="ceckbox">
+
+                <input type="radio" name="gender" id="ceckbox" value="women">
+
+                Female
+
+            </label>
+
+            <label for="heckbox">
+
+                <input type="radio" name="gender" id="heckbox" value="man">
+
+                Male
+
+            </label>
+
+            <br><br>
+
+            <label for="coloee">
+
+                <input type="color" value="#F8BBD0" name="color" id="coloee">
+
+                Chose your color ?
+
+            </label>
+
+            <br>
+
+            <br><input type="text" value="READ ONLY" readonly>
+
+            <br><input type="text" value="READ ONLY" disabled>
+
+            <!--  disable ka ki value server par nhi jati  -->
+
+            <input type="number" min="1" max="10">
+
+
+            <br><br>
+
+            DATE ; <input type="date">
+
+            <br><br>
+
+            WEEK ; <input type="week">
+
+            <br><br>
+
+            TIME ; <input type="time">
+
+            <br><br>
+
+            MONTH ; <input type="month">
+
+            <br><br>
+            DATETIME LOCAL ; <input type="datetime-local">
+
+            <br><br>
+
+            <label>
+
+                Write your email
+
+                <br><br>
+
+                <input type="email">
+
+                <input type="submit">
+
+                <br><br>
+
+                Write a tel no ?
+
+                <br><br>
+
+                <input type="tel">
+
+                <br><br>
+
+                Write a no ?
+                <br><br>
+
+
+                <input type="number">
+
+            </label>
+
+            <input type="hidden" name="value" value="123">
+
+            <input type="range" min="10" step="10" max="100">
+
+            <input type="reset" value="reset">
+
+            <input type="month">
+
+            <input type="time">
+
+            <input type="file">
+
+        </fieldset>
+
+    </form>
+
+    <a id="ancar" href="https://youtube.com/" target="_blank"> Code with abdullah </a>
+
+    <br><br>
+
+    <a href="https://chatgpt.com/c/695a709f-a9b4-8322-88a7-6b6c19c919c9" target="_blank"> Code with abdullah </a>
+
+    <br><br>
+
+    <a href="./cv.html" target="_blank"> Code with abdullah </a>
+
+    <br><br>
+
+    <!--block   -->
+
+    <h4> This a block </h4>
+    <p> block is </p>
+
+    <!--inline  -->
+
+    <p>this is a specal <span> hey <small>hey</small>
+            <p>hey</p>
+        </span> </p>
+
+    <!--  block element khud to next line mey hota ha but os key key agay wala tag bi new line mey ata ha  -->
+
+    <br>
+
+    <article>I am a article</article>
+
+    <br>
+
+    <div>
+
+        <div>
+
+            <b>I am bold</b>
+
+        </div>
+        and
+
+        <div>
+
+            <small>I am small</small>
+
+        </div>
+        and
+
+
+
+        <div>
+
+            <i>I am italic</i>
+        </div>
+
+    </div>
+
+    <div>
+        <input type="text" name="" id="">
+
+        <input type="text">
+
+        <input type="number" name="" id="">
+
+    </div>
+
+    <div>
+
+        <input type="text" name="" id="">
+
+    </div>
+
+
+</body>
+
+</html>

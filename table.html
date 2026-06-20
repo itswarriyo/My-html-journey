@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Table All Attributes</title>
+</head>
+
+<body>
+
+    <table border="2" width="80%" align="center" cellpadding="10" cellspacing="5" bordercolor="blue" bgcolor="#f0f8ff"
+        summary="This table shows student complete record">
+
+        <caption align="top">
+            <b>Student Record Table</b>
+        </caption>
+
+        <thead bgcolor="#2c3e50">
+            <tr align="left">
+                <th height="40" style="color:white;">ID</th>
+                <th style="color:white;">Name</th>
+                <th style="color:white;">Class</th>
+                <th style="color:white;">Subject</th>
+                <th style="color:white;">Marks</th>
+            </tr>
+        </thead>
+
+        <tbody align="center">
+            <tr bgcolor="#dff9fb">
+                <td>1</td>
+                <td>Ali Khan</td>
+                <td>10th</td>
+                <td>Math</td>
+                <td>85</td>
+            </tr>
+
+            <tr bgcolor="#c7ecee">
+                <td>2</td>
+                <td>Ahmed Raza</td>
+                <td>10th</td>
+                <td>Science</td>
+                <td rowspan="">90</td>
+            </tr>
+
+            <tr bgcolor="#dff9fb">
+                <td>3</td>
+                <td>Sara Noor</td>
+                <td>9th</td>
+                <td>English</td>
+                <td>88</td>
+            </tr>
+        </tbody>
+
+        <tfoot bgcolor="#95afc0">
+            <tr>
+                <td colspan="4" rowspan="2"><b>Total Students</b></td>
+                <td><b>3</b></td>
+            </tr>
+        </tfoot>
+
+    </table>
+
+</body>
+
+</html>
